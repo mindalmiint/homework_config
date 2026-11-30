@@ -1,0 +1,2 @@
+watering = {minutes = 25, phase = 2}
+sensors = {}

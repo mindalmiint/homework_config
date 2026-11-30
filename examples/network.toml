@@ -1,0 +1,2 @@
+ports = 8
+queue = {capacity = 32, reserve = 4}
